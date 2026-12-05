@@ -19,3 +19,26 @@ Smokers show more variance in tip amount relative to bill size, though no strong
 The dataset is small (244 rows) and collected from a single restaurant context, limiting generalizability.
 
 ## How to Run
+1. Create a Python 3.11 environment and install the dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Launch Jupyter and open `analysis.ipynb`:
+   ```bash
+   jupyter notebook analysis.ipynb
+   ```
+3. Run all cells in order. The notebook loads the public `tips` dataset directly via
+   `seaborn.load_dataset("tips")` (no manual download needed) and regenerates both
+   figures in this directory: `bill_by_day.png` and `tip_scatter.png`.
+
+The figures are reproduced from the code in `analysis.ipynb`; the findings above are
+based on the 244 records in that dataset.
+
+## Visualizations
+
+- `bill_by_day.png` — average total bill by day of week (bar chart).
+- `tip_scatter.png` — tip amount vs total bill, coloured by smoking status.
+
+## Author
+
+Liu Zixuan (mc64181) — University of Macau
